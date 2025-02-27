@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: org.example
+  datasource:
+    url: jdbc:postgresql://localhost:5432/users2
+    username: postgres
+    password: postgres
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+server:
+  port: 8080
+
+custom:
+  parameter: Hello world
